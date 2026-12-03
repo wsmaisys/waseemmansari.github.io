@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T09:55:18.831575+00:00",
+  "lastUpdated": "2026-12-03T14:17:47.482735+00:00",
   "status": "live_synced",
   "kpis": {
     "totalVisitors30D": "8",
@@ -82,19 +82,14 @@
     },
     "90": {
       "kpis": {
-        "totalVisitors": "20",
-        "avgSessionDuration": "3m 11s",
-        "avgSessionDurationSec": 191,
-        "interactiveDemos": "7",
-        "totalViews": "32",
-        "totalSessions": "27"
+        "totalVisitors": "19",
+        "avgSessionDuration": "3m 44s",
+        "avgSessionDurationSec": 224,
+        "interactiveDemos": "4",
+        "totalViews": "26",
+        "totalSessions": "22"
       },
       "trajectory": [
-        {
-          "label": "Sep 03",
-          "visitors": 3,
-          "avgDuration": "0m 45s"
-        },
         {
           "label": "Sep 04",
           "visitors": 1,
