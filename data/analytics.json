@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-06T14:59:15.707834+00:00",
+  "lastUpdated": "2026-12-06T23:47:56.158415+00:00",
   "status": "live_synced",
   "kpis": {
     "totalVisitors30D": "8",
-    "avgSessionDuration": "2m 59s",
-    "avgSessionDurationSec": 179,
+    "avgSessionDuration": "2m 57s",
+    "avgSessionDurationSec": 177,
     "interactiveDemos": "3",
     "totalViews": "9",
     "totalSessions": "8",
@@ -14,35 +14,30 @@
     "7": {
       "kpis": {
         "totalVisitors": "1",
-        "avgSessionDuration": "22m 09s",
-        "avgSessionDurationSec": 1329,
-        "interactiveDemos": "2",
-        "totalViews": "2",
+        "avgSessionDuration": "0m 00s",
+        "avgSessionDurationSec": 0,
+        "interactiveDemos": "1",
+        "totalViews": "1",
         "totalSessions": "1"
       },
       "trajectory": [
         {
-          "label": "Nov 29",
+          "label": "Dec 07",
           "visitors": 1,
-          "avgDuration": "22m 09s"
+          "avgDuration": "0m 00s"
         }
       ]
     },
     "30": {
       "kpis": {
         "totalVisitors": "8",
-        "avgSessionDuration": "2m 59s",
-        "avgSessionDurationSec": 179,
+        "avgSessionDuration": "2m 57s",
+        "avgSessionDurationSec": 177,
         "interactiveDemos": "3",
         "totalViews": "9",
         "totalSessions": "8"
       },
       "trajectory": [
-        {
-          "label": "Nov 06",
-          "visitors": 1,
-          "avgDuration": "0m 08s"
-        },
         {
           "label": "Nov 07",
           "visitors": 1,
@@ -72,17 +67,22 @@
           "label": "Nov 29",
           "visitors": 1,
           "avgDuration": "22m 09s"
+        },
+        {
+          "label": "Dec 07",
+          "visitors": 1,
+          "avgDuration": "0m 00s"
         }
       ]
     },
     "90": {
       "kpis": {
-        "totalVisitors": "19",
-        "avgSessionDuration": "3m 53s",
-        "avgSessionDurationSec": 233,
+        "totalVisitors": "20",
+        "avgSessionDuration": "3m 42s",
+        "avgSessionDurationSec": 222,
         "interactiveDemos": "4",
-        "totalViews": "24",
-        "totalSessions": "21"
+        "totalViews": "25",
+        "totalSessions": "22"
       },
       "trajectory": [
         {
@@ -164,16 +164,16 @@
           "label": "Nov 29",
           "visitors": 1,
           "avgDuration": "22m 09s"
+        },
+        {
+          "label": "Dec 07",
+          "visitors": 1,
+          "avgDuration": "0m 00s"
         }
       ]
     }
   },
   "trajectory": [
-    {
-      "label": "Nov 06",
-      "visitors": 1,
-      "avgDuration": "0m 08s"
-    },
     {
       "label": "Nov 07",
       "visitors": 1,
@@ -203,33 +203,38 @@
       "label": "Nov 29",
       "visitors": 1,
       "avgDuration": "22m 09s"
+    },
+    {
+      "label": "Dec 07",
+      "visitors": 1,
+      "avgDuration": "0m 00s"
     }
   ],
   "countries": [
     {
       "name": "India",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "visitors": 4,
-      "percentage": 50,
+      "visitors": 3,
+      "percentage": 38,
       "gradient": "linear-gradient(90deg, #0891b2, #06b6d4)"
+    },
+    {
+      "name": "Singapore",
+      "flag": "\ud83c\uddf8\ud83c\uddec",
+      "visitors": 2,
+      "percentage": 25,
+      "gradient": "linear-gradient(90deg, #06b6d4, #10b981)"
     },
     {
       "name": "Sweden",
       "flag": "\ud83c\udf10",
       "visitors": 2,
       "percentage": 25,
-      "gradient": "linear-gradient(90deg, #06b6d4, #10b981)"
+      "gradient": "linear-gradient(90deg, #f59e0b, #f97316)"
     },
     {
       "name": "(not set)",
       "flag": "\ud83c\udf10",
-      "visitors": 1,
-      "percentage": 12,
-      "gradient": "linear-gradient(90deg, #f59e0b, #f97316)"
-    },
-    {
-      "name": "Singapore",
-      "flag": "\ud83c\uddf8\ud83c\uddec",
       "visitors": 1,
       "percentage": 12,
       "gradient": "linear-gradient(90deg, #f43f5e, #fb7185)"
@@ -264,20 +269,20 @@
   "sources": [
     {
       "label": "\ud83e\udd16 Direct",
-      "percentage": "62%",
+      "percentage": "75%",
       "color": "#0891b2",
-      "users": 5
-    },
-    {
-      "label": "\ud83d\udd0d Organic Search",
-      "percentage": "25%",
-      "color": "#8b5cf6",
-      "users": 2
+      "users": 6
     },
     {
       "label": "\ud83d\udd17 AI Assistant",
       "percentage": "12%",
       "color": "#0891b2",
+      "users": 1
+    },
+    {
+      "label": "\ud83d\udd0d Organic Search",
+      "percentage": "12%",
+      "color": "#8b5cf6",
       "users": 1
     }
   ]
