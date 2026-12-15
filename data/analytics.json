@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T11:53:20.937950+00:00",
+  "lastUpdated": "2026-12-15T09:16:59.715522+00:00",
   "status": "live_synced",
   "kpis": {
     "totalVisitors30D": "6",
@@ -13,20 +13,14 @@
   "periods": {
     "7": {
       "kpis": {
-        "totalVisitors": "1",
+        "totalVisitors": "0",
         "avgSessionDuration": "0m 00s",
         "avgSessionDurationSec": 0,
-        "interactiveDemos": "1",
-        "totalViews": "1",
-        "totalSessions": "1"
+        "interactiveDemos": "0",
+        "totalViews": "0",
+        "totalSessions": "0"
       },
-      "trajectory": [
-        {
-          "label": "Dec 07",
-          "visitors": 1,
-          "avgDuration": "0m 00s"
-        }
-      ]
+      "trajectory": []
     },
     "30": {
       "kpis": {
@@ -67,19 +61,14 @@
     },
     "90": {
       "kpis": {
-        "totalVisitors": "18",
-        "avgSessionDuration": "2m 36s",
-        "avgSessionDurationSec": 156,
+        "totalVisitors": "17",
+        "avgSessionDuration": "2m 44s",
+        "avgSessionDurationSec": 164,
         "interactiveDemos": "4",
-        "totalViews": "21",
-        "totalSessions": "20"
+        "totalViews": "20",
+        "totalSessions": "19"
       },
       "trajectory": [
-        {
-          "label": "Sep 15",
-          "visitors": 1,
-          "avgDuration": "0m 01s"
-        },
         {
           "label": "Sep 17",
           "visitors": 1,
