@@ -1,35 +1,41 @@
 {
-  "lastUpdated": "2026-12-26T04:04:41.589203+00:00",
+  "lastUpdated": "2026-12-26T12:14:22.643259+00:00",
   "status": "live_synced",
   "kpis": {
     "totalVisitors30D": "3",
-    "avgSessionDuration": "7m 54s",
-    "avgSessionDurationSec": 474,
+    "avgSessionDuration": "6m 16s",
+    "avgSessionDurationSec": 376,
     "interactiveDemos": "3",
-    "totalViews": "4",
-    "totalSessions": "3",
+    "totalViews": "5",
+    "totalSessions": "4",
     "countriesCount": "2"
   },
   "periods": {
     "7": {
       "kpis": {
-        "totalVisitors": "0",
-        "avgSessionDuration": "0m 00s",
-        "avgSessionDurationSec": 0,
-        "interactiveDemos": "0",
-        "totalViews": "0",
-        "totalSessions": "0"
+        "totalVisitors": "1",
+        "avgSessionDuration": "1m 20s",
+        "avgSessionDurationSec": 80,
+        "interactiveDemos": "1",
+        "totalViews": "1",
+        "totalSessions": "1"
       },
-      "trajectory": []
+      "trajectory": [
+        {
+          "label": "Dec 26",
+          "visitors": 1,
+          "avgDuration": "1m 20s"
+        }
+      ]
     },
     "30": {
       "kpis": {
         "totalVisitors": "3",
-        "avgSessionDuration": "7m 54s",
-        "avgSessionDurationSec": 474,
+        "avgSessionDuration": "6m 16s",
+        "avgSessionDurationSec": 376,
         "interactiveDemos": "3",
-        "totalViews": "4",
-        "totalSessions": "3"
+        "totalViews": "5",
+        "totalSessions": "4"
       },
       "trajectory": [
         {
@@ -46,17 +52,22 @@
           "label": "Dec 07",
           "visitors": 1,
           "avgDuration": "0m 00s"
+        },
+        {
+          "label": "Dec 26",
+          "visitors": 1,
+          "avgDuration": "1m 20s"
         }
       ]
     },
     "90": {
       "kpis": {
         "totalVisitors": "16",
-        "avgSessionDuration": "2m 53s",
-        "avgSessionDurationSec": 173,
+        "avgSessionDuration": "2m 48s",
+        "avgSessionDurationSec": 168,
         "interactiveDemos": "4",
-        "totalViews": "19",
-        "totalSessions": "18"
+        "totalViews": "20",
+        "totalSessions": "19"
       },
       "trajectory": [
         {
@@ -128,6 +139,11 @@
           "label": "Dec 07",
           "visitors": 1,
           "avgDuration": "0m 00s"
+        },
+        {
+          "label": "Dec 26",
+          "visitors": 1,
+          "avgDuration": "1m 20s"
         }
       ]
     }
@@ -147,6 +163,11 @@
       "label": "Dec 07",
       "visitors": 1,
       "avgDuration": "0m 00s"
+    },
+    {
+      "label": "Dec 26",
+      "visitors": 1,
+      "avgDuration": "1m 20s"
     }
   ],
   "countries": [
