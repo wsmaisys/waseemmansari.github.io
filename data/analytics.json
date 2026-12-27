@@ -1,41 +1,46 @@
 {
-  "lastUpdated": "2026-12-27T03:46:49.968562+00:00",
+  "lastUpdated": "2026-12-27T12:28:29.666230+00:00",
   "status": "live_synced",
   "kpis": {
     "totalVisitors30D": "4",
-    "avgSessionDuration": "6m 08s",
-    "avgSessionDurationSec": 368,
+    "avgSessionDuration": "4m 54s",
+    "avgSessionDurationSec": 294,
     "interactiveDemos": "2",
-    "totalViews": "5",
-    "totalSessions": "4",
+    "totalViews": "6",
+    "totalSessions": "5",
     "countriesCount": "2"
   },
   "periods": {
     "7": {
       "kpis": {
         "totalVisitors": "2",
-        "avgSessionDuration": "1m 11s",
-        "avgSessionDurationSec": 71,
+        "avgSessionDuration": "0m 47s",
+        "avgSessionDurationSec": 47,
         "interactiveDemos": "2",
-        "totalViews": "2",
-        "totalSessions": "2"
+        "totalViews": "3",
+        "totalSessions": "3"
       },
       "trajectory": [
         {
           "label": "Dec 26",
           "visitors": 2,
           "avgDuration": "1m 11s"
+        },
+        {
+          "label": "Dec 27",
+          "visitors": 1,
+          "avgDuration": "0m 00s"
         }
       ]
     },
     "30": {
       "kpis": {
         "totalVisitors": "4",
-        "avgSessionDuration": "6m 08s",
-        "avgSessionDurationSec": 368,
+        "avgSessionDuration": "4m 54s",
+        "avgSessionDurationSec": 294,
         "interactiveDemos": "2",
-        "totalViews": "5",
-        "totalSessions": "4"
+        "totalViews": "6",
+        "totalSessions": "5"
       },
       "trajectory": [
         {
@@ -52,17 +57,22 @@
           "label": "Dec 26",
           "visitors": 2,
           "avgDuration": "1m 11s"
+        },
+        {
+          "label": "Dec 27",
+          "visitors": 1,
+          "avgDuration": "0m 00s"
         }
       ]
     },
     "90": {
       "kpis": {
         "totalVisitors": "17",
-        "avgSessionDuration": "2m 43s",
-        "avgSessionDurationSec": 163,
+        "avgSessionDuration": "2m 35s",
+        "avgSessionDurationSec": 155,
         "interactiveDemos": "4",
-        "totalViews": "21",
-        "totalSessions": "20"
+        "totalViews": "22",
+        "totalSessions": "21"
       },
       "trajectory": [
         {
@@ -139,6 +149,11 @@
           "label": "Dec 26",
           "visitors": 2,
           "avgDuration": "1m 11s"
+        },
+        {
+          "label": "Dec 27",
+          "visitors": 1,
+          "avgDuration": "0m 00s"
         }
       ]
     }
@@ -158,6 +173,11 @@
       "label": "Dec 26",
       "visitors": 2,
       "avgDuration": "1m 11s"
+    },
+    {
+      "label": "Dec 27",
+      "visitors": 1,
+      "avgDuration": "0m 00s"
     }
   ],
   "countries": [
