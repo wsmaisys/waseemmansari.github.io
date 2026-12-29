@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-29T14:21:41.845498+00:00",
+  "lastUpdated": "2026-12-29T22:58:18.503636+00:00",
   "status": "live_synced",
   "kpis": {
-    "totalVisitors30D": "4",
-    "avgSessionDuration": "4m 54s",
-    "avgSessionDurationSec": 294,
-    "interactiveDemos": "2",
-    "totalViews": "6",
-    "totalSessions": "5",
+    "totalVisitors30D": "3",
+    "avgSessionDuration": "0m 35s",
+    "avgSessionDurationSec": 35,
+    "interactiveDemos": "34",
+    "totalViews": "4",
+    "totalSessions": "4",
     "countriesCount": "2"
   },
   "periods": {
@@ -35,19 +35,14 @@
     },
     "30": {
       "kpis": {
-        "totalVisitors": "4",
-        "avgSessionDuration": "4m 54s",
-        "avgSessionDurationSec": 294,
-        "interactiveDemos": "2",
-        "totalViews": "6",
-        "totalSessions": "5"
+        "totalVisitors": "3",
+        "avgSessionDuration": "0m 35s",
+        "avgSessionDurationSec": 35,
+        "interactiveDemos": "3",
+        "totalViews": "4",
+        "totalSessions": "4"
       },
       "trajectory": [
-        {
-          "label": "Nov 29",
-          "visitors": 1,
-          "avgDuration": "22m 09s"
-        },
         {
           "label": "Dec 07",
           "visitors": 1,
@@ -150,11 +145,6 @@
   },
   "trajectory": [
     {
-      "label": "Nov 29",
-      "visitors": 1,
-      "avgDuration": "22m 09s"
-    },
-    {
       "label": "Dec 07",
       "visitors": 1,
       "avgDuration": "0m 00s"
@@ -174,15 +164,15 @@
     {
       "name": "India",
       "flag": "\ud83c\uddee\ud83c\uddf3",
-      "visitors": 3,
-      "percentage": 75,
+      "visitors": 2,
+      "percentage": 67,
       "gradient": "linear-gradient(90deg, #0891b2, #06b6d4)"
     },
     {
       "name": "Singapore",
       "flag": "\ud83c\uddf8\ud83c\uddec",
       "visitors": 1,
-      "percentage": 25,
+      "percentage": 33,
       "gradient": "linear-gradient(90deg, #06b6d4, #10b981)"
     }
   ],
@@ -215,15 +205,9 @@
   "sources": [
     {
       "label": "\ud83e\udd16 Direct",
-      "percentage": "75%",
+      "percentage": "100%",
       "color": "#0891b2",
       "users": 3
-    },
-    {
-      "label": "\ud83d\udd17 AI Assistant",
-      "percentage": "25%",
-      "color": "#0891b2",
-      "users": 1
     }
   ]
 }
